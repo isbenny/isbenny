@@ -1,0 +1,26 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title desc">
+<title id="title">Benny · Applied AI</title>
+<desc id="desc">A running track branches at a decision point into two paths for an agent, execute and review.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7591ac" opacity=".28"/></pattern>
+  <path id="track" d="M495 103H658a60 60 0 1 0 0-120H592a60 60 0 1 0 0 120H790"/>
+</defs>
+<rect width="1000" height="230" rx="16" fill="#101c2c"/>
+<path fill="url(#grid)" d="M440 0H998V230H440z"/>
+<g font-family="ui-monospace,Consolas,monospace" font-weight="bold">
+  <text x="46" y="50" letter-spacing="3" font-size="15" fill="#64e5bd">ISBENNY / APPLIED AI</text>
+  <text x="40" y="141" font-family="Arial,Helvetica,sans-serif" font-size="94" letter-spacing="-5" fill="#f3f8fc">Benny<tspan fill="#64e5bd">.</tspan></text>
+  <text x="46" y="191" font-weight="normal" fill="#bcd0e7" font-size="19">AI engineer &amp; marathon runner</text>
+  <g transform="translate(0 63)" fill="none" stroke-width="3" stroke-linecap="round">
+    <g stroke="#34526b"><use xlink:href="#track" y="-18"/><use xlink:href="#track" y="-9"/><use xlink:href="#track" y="9"/><use xlink:href="#track" y="18"/></g>
+    <use xlink:href="#track" stroke="#64e5bd"/>
+    <path d="M787 103H860" stroke="#64e5bd"/>
+    <path d="M787 103C816 103 801 4 860 4" stroke="#ffb36e" stroke-dasharray="5 7"/>
+    <circle cx="787" cy="103" r="7" stroke="#64e5bd" fill="#101c2c"/>
+    <circle cx="860" cy="4" r="4" stroke="#ffb36e" fill="#ffb36e"/>
+    <circle cx="860" cy="103" r="4" stroke="#64e5bd" fill="#64e5bd"/>
+  </g>
+  <text x="878" y="72" font-size="15" fill="#ffbe82" letter-spacing="1">REVIEW</text>
+  <text x="878" y="171" font-size="15" fill="#64e5bd" letter-spacing="1">EXECUTE</text>
+</g></svg>
+
