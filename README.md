@@ -20,11 +20,11 @@ I build local-first tools for work and running. My current focus is how agents c
 
 ## Selected work　/　代表作
 
-### [Awesome WorkBuddy](https://github.com/isbenny/awesome-workbuddy)　·　企业实用资源库
+### [Awesome WorkBuddy](https://github.com/isbenny/awesome-workbuddy)　·　全场景实用资源库
 
-按岗位和任务找行业工作台、解决方案、智能体、Skill、连接器和应用。试算供应商调价、到货缺口和应收差额，或带着样例与验收条件让 WorkBuddy 做一版自己的工具。
+按学习、生活、创作和工作场景查找资料。用离线工具算跑步配速、规划阅读进度、核对供应商报价，或把带有样例和验收条件的技能导入 WorkBuddy。
 
-[在线搜索与试用](https://isbenny.github.io/awesome-workbuddy/)　/　[行业任务卡](https://github.com/isbenny/awesome-workbuddy/blob/main/TASKS.md)　/　[分享你的工作台](https://github.com/isbenny/awesome-workbuddy/blob/main/CONTRIBUTING.md)
+[在线搜索与试用](https://isbenny.github.io/awesome-workbuddy/)　/　[选择技能](https://isbenny.github.io/awesome-workbuddy/#import)　/　[任务卡](https://github.com/isbenny/awesome-workbuddy/blob/main/TASKS.md)　/　[分享你的工作台](https://github.com/isbenny/awesome-workbuddy/blob/main/CONTRIBUTING.md)
 
 ### [DeskBits](https://github.com/isbenny/deskbits)　·　办公对表工具
 
