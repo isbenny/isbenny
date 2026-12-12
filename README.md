@@ -1,6 +1,6 @@
 [![Benny · Agents + 42.195 km · A runner and a robot on a pixel-art riverfront at sunset](https://raw.githubusercontent.com/isbenny/isbenny/main/benny-run.png)](https://isbenny.github.io/awesome-workbuddy/#gallery)
 
-**你好，我是 Benny。** 我做 AI 应用，也跑马拉松。我关心的是怎样让工具在本机运行，也让用户能核对模型给出的答案。
+**你好，我是 Benny。** 我做 AI 应用，也跑马拉松。我喜欢把日常问题做成能在本机运行的小工具，从核对两版报价单，到判断一次长跑有没有掉速。
 
 I build local-first AI agents and tools for work and running. I like small experiments that make model errors easy to spot.
 
@@ -21,7 +21,7 @@ I build local-first AI agents and tools for work and running. I like small exper
 | [PaceProof](https://github.com/isbenny/paceproof) | 用 12 个合成案例测试 AI 教练，区分有依据、与证据矛盾和无法判断。 | [试答三题](https://github.com/isbenny/paceproof#three-quick-cases) |
 | [知乐 Zhile](https://github.com/isbenny/zhile) | 基于 go-music-dl 改造 Android 和 Web 音乐体验，支持本地音乐与歌单。 | [上游与改动](https://github.com/isbenny/zhile/blob/main/NOTICE) |
 
-## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/lab.png" width="32" alt=""> 最近在学　/　Agent Lab
+## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/lab.png" width="32" alt=""> 最近在学　/　[Agent Lab](https://github.com/isbenny/agent-lab)
 
 **2026.12.12 · 在浏览器和本机跑 Qwen。** 我让小模型搭一个带退款预警的电商工作台。它给了格式正确的配置，却选了项目管理模板。我把这个错误写进回归测试，让明确的业务指标优先决定模板。[复现过程与修复 →](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)
 
@@ -35,11 +35,20 @@ I build local-first AI agents and tools for work and running. I like small exper
 
 **10 公里跑了 50 分钟，后半程掉速了吗？** 同一个完赛时间，后半程可能更快、更慢，也可能和前半程一样。这是我写 [PaceProof](https://github.com/isbenny/paceproof) 的起点。如果你也在做运动数据分析，欢迎[出一道容易让 AI 答错的题](https://github.com/isbenny/paceproof/issues/new)。
 
+<a id="agent-forks"></a>
+
 <details>
 <summary>二次开发选型 · Agent forks</summary>
 
 以下是我用来学习和做实验的上游项目，保留原作者署名和许可。
 
 [Qwen-Agent](https://github.com/isbenny/Qwen-Agent) · 中文工具调用　/　[nanobot](https://github.com/isbenny/nanobot) · 个人助手　/　[smolagents](https://github.com/isbenny/smolagents) · 评测实验
+
+</details>
+
+<details>
+<summary>像素横幅是怎么画的？</summary>
+
+我用 [Python 和 Pillow](https://github.com/isbenny/isbenny/blob/main/draw_profile.py) 逐格画出跑者和字母，背景和图标来自 [Awesome WorkBuddy 的像素画](https://github.com/isbenny/awesome-workbuddy/blob/52268d874f5c14e8bd2a23266629d9f022860ba7/artwork.py)。把两个仓库克隆到同一目录下，在 `isbenny` 里安装 Pillow，运行 `python draw_profile.py` 就能重新绘制横幅和三个图标。
 
 </details>
