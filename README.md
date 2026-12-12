@@ -1,4 +1,4 @@
-![Benny · AI Engineer and Marathon Runner. A lime route climbs a blue wireframe ridge.](./track.svg)
+![Benny · AI Engineer and Marathon Runner. A lime route climbs a blue wireframe ridge.](https://raw.githubusercontent.com/isbenny/isbenny/703cb0f25a5386f32d7e5b9fabd634bb9af0789e/track.svg)
 
 **我做 AI 智能体，也跑马拉松。** 我把跑步中遇到的问题做成工具，用真实的使用场景检验模型。
 
@@ -12,7 +12,7 @@ I build local-first agents for runners. RunWise turns watch data into training p
 
 **10 公里跑了 50 分钟，后半程掉速了吗？** 前后各跑 25 分钟，或者先跑 23 分钟再跑 27 分钟，总用时都一样。PaceProof 用 12 个合成案例，检查模型能否分清「有依据」「有矛盾」「无法判断」。
 
-[30 秒试跑](https://github.com/isbenny/paceproof#try-it-in-30-seconds)　/　[评分源码](https://github.com/isbenny/paceproof/blob/main/paceproof.py)　/　[Qwen-Agent 示例](https://github.com/isbenny/paceproof/blob/main/qwen_eval.py)
+[在线答三题](https://github.com/isbenny/paceproof#three-quick-cases)　/　[30 秒试跑](https://github.com/isbenny/paceproof#try-it-in-30-seconds)　/　[评分源码](https://github.com/isbenny/paceproof/blob/main/paceproof.py)　/　[Qwen-Agent 示例](https://github.com/isbenny/paceproof/blob/main/qwen_eval.py)
 
 ### [RunWise AI Coach](https://github.com/isbenny/runwise-ai-coach)　·　稳跑 AI 教练
 
