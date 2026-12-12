@@ -1,28 +1,35 @@
-![Benny · Applied AI — AI engineer and marathon runner. A running track splits into two paths, execute and review.](./track.svg)
+![Benny · AI Engineer and Marathon Runner. A lime route climbs a blue wireframe ridge.](./track.svg)
 
-**我做本地优先的 AI 工具，也跑马拉松。** 跑完一次长距离，我最想知道的是，下一次训练该不该调整。这个问题让我开始做稳跑。
+**我做 AI 智能体，也跑马拉松。** 我把跑步中遇到的问题做成工具，用真实的使用场景检验模型。
 
-I build local-first agents and creative tools. As a marathon runner, I started RunWise with a question I ask after every long run. **What should change in my next workout, and why?**
+I build local-first agents for runners. RunWise turns watch data into training plans. PaceProof checks what an agent can actually infer from that data.
 
-## [RunWise AI Coach · 稳跑 AI 教练](https://github.com/isbenny/runwise-ai-coach)
+[**PaceProof ↗**](https://github.com/isbenny/paceproof)　 · 　[RunWise](https://github.com/isbenny/runwise-ai-coach)　 · 　[Zhile](https://github.com/isbenny/zhile)　 · 　[Agent forks](#agent-forks)
 
-A coaching skill for Garmin and COROS. The watch supplies the observations, Python handles the calculations, and the runner decides whether to accept a change.
+## Selected work　/　代表作
 
-**如果手表只返回总距离和用时，AI 能判断我后半程掉速了吗？**
+### [PaceProof](https://github.com/isbenny/paceproof)　·　AI 教练评测
 
-不能。10 公里用时 50 分钟，均速是 5′00″/km。前后各跑 25 分钟，或者前半程 23 分钟、后半程 27 分钟，均速都一样。稳跑会保留可核实的均速，标明分段缺失。调整课表前，它会列出改动和依据，等跑者确认。
+**10 公里跑了 50 分钟，后半程掉速了吗？** 前后各跑 25 分钟，或者先跑 23 分钟再跑 27 分钟，总用时都一样。PaceProof 用 12 个合成案例，检查模型能否分清「有依据」「有矛盾」「无法判断」。
 
-[安装指南 · Setup](https://github.com/isbenny/runwise-ai-coach/blob/main/references/workbuddy-desktop.md) · [计算规则 · Data contract](https://github.com/isbenny/runwise-ai-coach/blob/main/references/calculations.md) · [课表版本与回滚 · Plan history](https://github.com/isbenny/runwise-ai-coach/blob/main/references/persistence.md)
+[30 秒试跑](https://github.com/isbenny/paceproof#try-it-in-30-seconds)　/　[评分源码](https://github.com/isbenny/paceproof/blob/main/paceproof.py)　/　[Qwen-Agent 示例](https://github.com/isbenny/paceproof/blob/main/qwen_eval.py)
 
-## [Zhile · 知乐](https://github.com/isbenny/zhile)
+### [RunWise AI Coach](https://github.com/isbenny/runwise-ai-coach)　·　稳跑 AI 教练
 
-An Android and web music player adapted from [go-music-dl](https://github.com/guohuiyuan/go-music-dl) under AGPL-3.0.
+通过 MCP 读取获授权的 Garmin 和 COROS 训练数据。Python 负责计算，智能体解释调课依据，跑者确认后再保存新版本。
 
-我重新设计了从发现音乐到播放的路径，把本地音乐、歌单和在线播放放进同一套导航。可以从[修改说明](https://github.com/isbenny/zhile/blob/main/NOTICE)查看与上游的差异，也可以直接看[构建过程](https://github.com/isbenny/zhile/blob/main/docs/BUILD.md)。
+[安装指南](https://github.com/isbenny/runwise-ai-coach/blob/main/references/workbuddy-desktop.md)　/　[计算规则](https://github.com/isbenny/runwise-ai-coach/blob/main/references/calculations.md)　/　[版本与回滚](https://github.com/isbenny/runwise-ai-coach/blob/main/references/persistence.md)
 
-## In the lab · 内部研发
+### [Zhile](https://github.com/isbenny/zhile)　·　知乐
 
-- **Local agents** — 让智能体给出原文依据，把需要人工确认的操作停在执行前。
-- **Creative tools** — 把脚本拆成镜头，逐个匹配素材，标出还需要补拍的画面。
+基于 [go-music-dl](https://github.com/guohuiyuan/go-music-dl) 的 Android 与 Web 音乐工具。我重新设计了从发现音乐到播放的路径，整合本地音乐和歌单，并保留 AGPL-3.0 许可及上游署名。
 
-欢迎在 [RunWise Issues](https://github.com/isbenny/runwise-ai-coach/issues) 分享一个你希望 AI 教练能回答的问题。Please use synthetic examples and keep GPS tracks and account details private.
+[改动说明](https://github.com/isbenny/zhile/blob/main/NOTICE)　/　[构建过程](https://github.com/isbenny/zhile/blob/main/docs/BUILD.md)
+
+## Agent forks
+
+以下是我为二次开发选的开源项目。各 Fork 保留原作者署名和许可。
+
+[**Qwen-Agent**](https://github.com/isbenny/Qwen-Agent) · 工具调用　 / 　[**nanobot**](https://github.com/isbenny/nanobot) · 个人助手　 / 　[**smolagents**](https://github.com/isbenny/smolagents) · 评测实验
+
+**遇到过 AI 教练看错数据吗？** 欢迎用虚构数字[给 PaceProof 出一道题](https://github.com/isbenny/paceproof/issues/new)。
