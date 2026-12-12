@@ -4,7 +4,7 @@
 
 I build local-first tools for work and running. My current focus is how agents call tools and handle incomplete evidence.
 
-[**办公工具 ↗**](https://github.com/isbenny/deskbits)　 · 　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　 · 　[在线答三题](https://github.com/isbenny/paceproof#three-quick-cases)　 · 　[Agent forks](#agent-forks)
+[**WorkBuddy 资源库 ↗**](https://github.com/isbenny/awesome-workbuddy)　 · 　[办公工具](https://github.com/isbenny/deskbits)　 · 　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　 · 　[在线答三题](https://github.com/isbenny/paceproof#three-quick-cases)　 · 　[Agent forks](#agent-forks)
 
 ## Learning now　/　最近在学
 
@@ -19,6 +19,12 @@ I build local-first tools for work and running. My current focus is how agents c
 下一步准备用本地 Qwen 模型测试工具选择和追问。 [查看实验计划 →](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)
 
 ## Selected work　/　代表作
+
+### [Awesome WorkBuddy](https://github.com/isbenny/awesome-workbuddy)　·　企业实用资源库
+
+按岗位和任务找行业工作台、解决方案、智能体、Skill、连接器和应用。试算供应商调价、到货缺口和应收差额，或带着样例与验收条件让 WorkBuddy 做一版自己的工具。
+
+[在线搜索与试用](https://isbenny.github.io/awesome-workbuddy/)　/　[行业任务卡](https://github.com/isbenny/awesome-workbuddy/blob/main/TASKS.md)　/　[分享你的工作台](https://github.com/isbenny/awesome-workbuddy/blob/main/CONTRIBUTING.md)
 
 ### [DeskBits](https://github.com/isbenny/deskbits)　·　办公对表工具
 
