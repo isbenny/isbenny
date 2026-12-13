@@ -1,16 +1,16 @@
 [![Benny · Agents + 42.195 km · A runner and a robot on a pixel-art riverfront at sunset](https://raw.githubusercontent.com/isbenny/isbenny/main/benny-run.png)](https://isbenny.github.io/awesome-workbuddy/#gallery)
 
-**你好，我是 Benny。** 我做 AI 应用，也跑马拉松。我喜欢把日常问题做成能在本机运行的小工具，从核对两版报价单，到判断一次长跑有没有掉速。
+**你好，我是 Benny。** 我是 AI 应用开发者，也跑马拉松。我从工作和训练里的小麻烦开始做产品。让模型读懂需求，让代码算清结果，再用反例检查它在哪些地方会出错。
 
-I build local-first AI agents and tools for work and running. I like small experiments that make model errors easy to spot.
+I build local-first AI tools for office work and running. I publish working demos, test cases, and the mistakes that changed my designs.
 
-[**试玩工作台**](https://isbenny.github.io/awesome-workbuddy/#gallery)　·　[**看一次模型误判**](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)　·　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　·　[跑步小测](https://github.com/isbenny/paceproof#three-quick-cases)
+[**把笔记变成工作台**](https://isbenny.github.io/awesome-workbuddy/#notes)　·　[**看一次模型误判**](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)　·　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　·　[跑步小测](https://github.com/isbenny/paceproof#three-quick-cases)
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/build.png" width="32" alt=""> 作品入口　/　Projects
 
 ### [Awesome WorkBuddy](https://github.com/isbenny/awesome-workbuddy) · 用一句话搭建工作台
 
-仓库里有 85 件配件，目标是 123 件，为什么要补 **45 件**？因为多出的电源和散热器补不了硬盘的缺口。打开下面的案例，把硬盘数量从 12 改成 32，就能看到哪些提醒消失了。
+**同一笔订单，为什么周报说要预警，大促复盘却说不用？** 支付 1,000 元，退款 100 元。两份资料分别把提醒线定在 8% 和 12%。在[资料转工作台](https://isbenny.github.io/awesome-workbuddy/#notes)载入三份示例，可以核对来源、试算差异，再决定用哪条规则。
 
 [**试算补货缺口 →**](https://isbenny.github.io/awesome-workbuddy/cases/parts/)　·　[12 个交互案例](https://isbenny.github.io/awesome-workbuddy/cases/)　·　[AI 搭建师](https://isbenny.github.io/awesome-workbuddy/#builder)　·　[源码与测试](https://github.com/isbenny/awesome-workbuddy/blob/main/test.mjs)
 
@@ -22,6 +22,8 @@ I build local-first AI agents and tools for work and running. I like small exper
 | [知乐 Zhile](https://github.com/isbenny/zhile) | 基于 go-music-dl 改造 Android 和 Web 音乐体验，支持本地音乐与歌单。 | [上游与改动](https://github.com/isbenny/zhile/blob/main/NOTICE) |
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/lab.png" width="32" alt=""> 最近在学　/　[Agent Lab](https://github.com/isbenny/agent-lab)
+
+**2026.12.13 · 模型选对工具了吗？** 同一组 8 道库存题，本机 Qwen 批量选择命中 5 道，逐条输出结构化决定命中 7 道。一次错误让我回头检查搭建师，修掉了「看最近 7 天」可能把退款阈值从 8% 改成 7% 的问题。[逐题记录与复现代码 →](https://github.com/isbenny/agent-lab/blob/main/04-routing.md)
 
 **2026.12.12 · 在浏览器和本机跑 Qwen。** 我让小模型搭一个带退款预警的电商工作台。它给了格式正确的配置，却选了项目管理模板。我把这个错误写进回归测试，让明确的业务指标优先决定模板。[复现过程与修复 →](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)
 
