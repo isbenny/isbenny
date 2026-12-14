@@ -4,9 +4,17 @@
 
 I build local-first AI tools for office work and running. I publish working demos, test cases, and the mistakes that changed my designs.
 
-[**把笔记变成工作台**](https://isbenny.github.io/awesome-workbuddy/#notes)　·　[**看一次模型误判**](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)　·　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　·　[跑步小测](https://github.com/isbenny/paceproof#three-quick-cases)
+[**试做一组图文卡片**](https://isbenny.github.io/benny-skills/)　·　[**把笔记变成工作台**](https://isbenny.github.io/awesome-workbuddy/#notes)　·　[**看一次模型误判**](https://github.com/isbenny/awesome-workbuddy/blob/main/FIELD-TEST.md)　·　[学习日志](https://github.com/isbenny/agent-lab/blob/main/LEARNING.md)　·　[跑步小测](https://github.com/isbenny/paceproof#three-quick-cases)
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/build.png" width="32" alt=""> 作品入口　/　Projects
+
+### [Benny Skills](https://github.com/isbenny/benny-skills) · 一稿多用
+
+一篇经营复盘，做成图文卡片、公众号草稿和口播字幕。我给改写流程加了一步数字核对。把「补 45 件」写成「补 54 件」时，可以按行号回到原稿检查。
+
+<a href="https://isbenny.github.io/benny-skills/"><img src="https://raw.githubusercontent.com/isbenny/benny-skills/main/examples/pixel.png" width="31%" alt="像素暮色"> <img src="https://raw.githubusercontent.com/isbenny/benny-skills/main/examples/ink.png" width="31%" alt="青墨山水"> <img src="https://raw.githubusercontent.com/isbenny/benny-skills/main/examples/sun.png" width="31%" alt="落日海报"></a>
+
+[**浏览器试用 →**](https://isbenny.github.io/benny-skills/)　·　[4 个 Agent Skills](https://github.com/isbenny/benny-skills/tree/main/skills)　·　[复现测试](https://github.com/isbenny/benny-skills/blob/main/test.js)
 
 ### [Awesome WorkBuddy](https://github.com/isbenny/awesome-workbuddy) · 用一句话搭建工作台
 
@@ -22,6 +30,8 @@ I build local-first AI tools for office work and running. I publish working demo
 | [知乐 Zhile](https://github.com/isbenny/zhile) | 基于 go-music-dl 改造 Android 和 Web 音乐体验，支持本地音乐与歌单。 | [上游与改动](https://github.com/isbenny/zhile/blob/main/NOTICE) |
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/lab.png" width="32" alt=""> 最近在学　/　[Agent Lab](https://github.com/isbenny/agent-lab)
+
+**2026.12.14 · 数字一样，内容就对了吗？** 两家店的销量对调，数字集合仍然相同。我在工具里保留了这个反例，明确哪些错误需要人工复核。[实验与复现 →](https://github.com/isbenny/agent-lab/blob/main/05-content-checks.md)
 
 **2026.12.13 · 模型选对工具了吗？** 同一组 8 道库存题，本机 Qwen 批量选择命中 5 道，逐条输出结构化决定命中 7 道。一次错误让我回头检查搭建师，修掉了「看最近 7 天」可能把退款阈值从 8% 改成 7% 的问题。[逐题记录与复现代码 →](https://github.com/isbenny/agent-lab/blob/main/04-routing.md)
 
