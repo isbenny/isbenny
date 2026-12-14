@@ -8,6 +8,12 @@ I build local-first AI tools for office work and running. I publish working demo
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/build.png" width="32" alt=""> 作品入口　/　Projects
 
+### [PoC Studio](https://github.com/isbenny/ai-poc-studio) · 企业 AI 场景验证台
+
+客户想买一台 AI 算力盒子，我会先请他带来三条脱敏询价。模型把「2 台」提成「2」时，报价人员要不要返工？把返工时间、电费和维护费一起算进去，再看设备多久能回本。
+
+[**试跑三条询价 →**](https://isbenny.github.io/ai-poc-studio/)　·　[调整成本假设](https://isbenny.github.io/ai-poc-studio/#cost)　·　[本机模型的漏项与复现](https://github.com/isbenny/ai-poc-studio#实测与复现)
+
 ### [Benny Skills](https://github.com/isbenny/benny-skills) · 一稿多用
 
 一篇经营复盘，做成图文卡片、公众号草稿和口播字幕。我给改写流程加了一步数字核对。把「补 45 件」写成「补 54 件」时，可以按行号回到原稿检查。
