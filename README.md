@@ -8,11 +8,11 @@ I build local-first AI tools for office work and running. I publish working demo
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/build.png" width="32" alt=""> 作品入口　/　Projects
 
-### [PoC Studio](https://github.com/isbenny/ai-poc-studio) · 企业 AI 场景验证台
+### [PoC Studio](https://github.com/isbenny/ai-poc-studio) · 企业 AI 工作台搭建与验证
 
-客户想买一台 AI 算力盒子，我会先请他带来三条脱敏询价。模型把「2 台」提成「2」时，报价人员要不要返工？把返工时间、电费和维护费一起算进去，再看设备多久能回本。
+我把售前演示做成可以带走的工作台。客户能自己剪一段视频、审核三份稿件，或把备货周期从 7 天改到 14 天，看补货单如何变化。演示结束后，把工作台、专家配置、Skill 和 MCP 工具带回本机复用。
 
-[**试跑三条询价 →**](https://isbenny.github.io/ai-poc-studio/)　·　[调整成本假设](https://isbenny.github.io/ai-poc-studio/#cost)　·　[本机模型的漏项与复现](https://github.com/isbenny/ai-poc-studio#实测与复现)
+[**试剪视频 →**](https://isbenny.github.io/ai-poc-studio/?demo=video)　·　[自媒体工作台](https://isbenny.github.io/ai-poc-studio/?demo=media)　·　[电商工作台](https://isbenny.github.io/ai-poc-studio/?demo=shop)　·　[WorkBuddy 交付清单](https://github.com/isbenny/ai-poc-studio/blob/main/WORKBUDDY.md)
 
 ### [Benny Skills](https://github.com/isbenny/benny-skills) · 一稿多用
 
