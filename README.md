@@ -8,11 +8,11 @@ I build local-first AI tools for office work and running. I publish working demo
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/build.png" width="32" alt=""> 作品入口　/　Projects
 
-### [PoC Studio](https://github.com/isbenny/ai-poc-studio) · 企业 AI 工作台搭建与验证
+### [PoC Studio](https://github.com/isbenny/ai-poc-studio) · WorkBuddy 与本地算力方案验证台
 
-我把售前演示做成可以带走的工作台。客户能自己剪一段视频、审核三份稿件，或把备货周期从 7 天改到 14 天，看补货单如何变化。演示结束后，把工作台、专家配置、Skill 和 MCP 工具带回本机复用。
+一条售后工单缺了序列号，AI 应该继续分派，还是退回补资料？我把这个问题做成了一次可操作的售前演练。换成自己的业务，安排专家、工具与人工复核，再用两笔账判断流程能省多少工时、服务器能替代多少推理费用。
 
-[**试剪视频 →**](https://isbenny.github.io/ai-poc-studio/?demo=video)　·　[自媒体工作台](https://isbenny.github.io/ai-poc-studio/?demo=media)　·　[电商工作台](https://isbenny.github.io/ai-poc-studio/?demo=shop)　·　[WorkBuddy 交付清单](https://github.com/isbenny/ai-poc-studio/blob/main/WORKBUDDY.md)
+[**自定义业务方案 →**](https://isbenny.github.io/ai-poc-studio/)　·　[试试剪辑与排期](https://isbenny.github.io/ai-poc-studio/?demo=diagnose)　·　[核对电商补货](https://isbenny.github.io/ai-poc-studio/?demo=shop)　·　[WorkBuddy 交付清单](https://github.com/isbenny/ai-poc-studio/blob/main/WORKBUDDY.md)
 
 ### [Benny Skills](https://github.com/isbenny/benny-skills) · 一稿多用
 
@@ -36,6 +36,8 @@ I build local-first AI tools for office work and running. I publish working demo
 | [知乐 Zhile](https://github.com/isbenny/zhile) | 基于 go-music-dl 改造 Android 和 Web 音乐体验，支持本地音乐与歌单。 | [上游与改动](https://github.com/isbenny/zhile/blob/main/NOTICE) |
 
 ## <img src="https://raw.githubusercontent.com/isbenny/isbenny/main/lab.png" width="32" alt=""> 最近在学　/　[Agent Lab](https://github.com/isbenny/agent-lab)
+
+**2026.12.15 · 省了人工，就该买服务器吗？** 一条虚构工单暴露了模型对业务状态的误判。我把复核过程和两种回报算法整理成了[可复现的试点记录 →](https://github.com/isbenny/agent-lab/blob/main/06-pilot.md)
 
 **2026.12.14 · 数字一样，内容就对了吗？** 两家店的销量对调，数字集合仍然相同。我在工具里保留了这个反例，明确哪些错误需要人工复核。[实验与复现 →](https://github.com/isbenny/agent-lab/blob/main/05-content-checks.md)
 
